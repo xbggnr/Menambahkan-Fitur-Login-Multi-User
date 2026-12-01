@@ -12,7 +12,7 @@ NRP: 5025251039
 
 ---
 
-## 1. Antarmuka Website (Placeholder Tangkapan Layar)
+## 1. Antarmuka Website
 
 > Bagian Halaman Utama
 >* `beranda.php` <br>
